@@ -10,6 +10,15 @@ Currently leading a team shipping a SaaS platform of 48+ microservices on AWS �
 - Platform engineering — build systems, developer experience, fleet-wide upgrades
 - Backend at scale — Java, Spring Boot, Kafka, Kubernetes, GraphQL
 
+### Things I care about
+
+- Simplicity over cleverness
+- Developer experience matters
+- Reliable systems beat perfect systems
+- Automate repetitive engineering work
+- Design for scale before optimization
+
+
 ### Featured projects
 
 | Project | What it demonstrates |
@@ -27,8 +36,19 @@ Data:         MySQL | MongoDB | Redis | Apache Kafka
 Architecture: Microservices | Event-Driven | Multi-Tenant SaaS | Service Mesh
 ```
 
+### Current Focus
+
+Building open-source backend systems that demonstrate:
+- Event Driven Architecture
+- Kafka
+- Distributed Transactions
+- Platform Engineering
+- Search Systems
+- Developer Tooling
+
 ### Currently
 
-- Building distributed systems patterns as open-source reference implementations
-- Preparing for AWS Solutions Architect Associate
-- Exploring Scala and Spark for data-intensive systems
+- Building production-grade distributed system reference implementations
+- Deep-diving into Kafka internals and stream processing
+- Studying AWS architecture patterns
+- Writing about backend engineering
